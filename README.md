@@ -76,19 +76,19 @@ curl -X POST https://your-worker.your-subdomain.workers.dev/api/extract \
 
 ## Metadata Fields
 
-| Field | Description | Example |
-|-------|-------------|---------|
-| `title` | Page title (from og:title, twitter:title, or `<title>`) | `"Example Page"` |
-| `description` | Page description (from meta description tags) | `"Page description text"` |
-| `image` | OG/Twitter image URL | `"https://example.com/image.jpg"` |
-| `author` | Author name or profile link | `"John Doe"` |
-| `date` | Publication date | `"2024-01-15"` |
-| `lang` | Language/locale | `"en-US"` |
-| `logo` | Site logo URL | `"https://example.com/logo.png"` |
-| `video` | Video URL (from og:video) | `"https://example.com/video.mp4"` |
-| `keywords` | Meta keywords | `"tag1, tag2"` |
-| `jsonld` | JSON-LD structured data | `{...}` |
-| `feeds` | RSS/Atom feed URLs (array) | `["https://example.com/rss"]` |
+| Field         | Description                                             | Example                           |
+| ------------- | ------------------------------------------------------- | --------------------------------- |
+| `title`       | Page title (from og:title, twitter:title, or `<title>`) | `"Example Page"`                  |
+| `description` | Page description (from meta description tags)           | `"Page description text"`         |
+| `image`       | OG/Twitter image URL                                    | `"https://example.com/image.jpg"` |
+| `author`      | Author name or profile link                             | `"John Doe"`                      |
+| `date`        | Publication date                                        | `"2024-01-15"`                    |
+| `lang`        | Language/locale                                         | `"en-US"`                         |
+| `logo`        | Site logo URL                                           | `"https://example.com/logo.png"`  |
+| `video`       | Video URL (from og:video)                               | `"https://example.com/video.mp4"` |
+| `keywords`    | Meta keywords                                           | `"tag1, tag2"`                    |
+| `jsonld`      | JSON-LD structured data                                 | `{...}`                           |
+| `feeds`       | RSS/Atom feed URLs (array)                              | `["https://example.com/rss"]`     |
 
 ## Getting Started
 
