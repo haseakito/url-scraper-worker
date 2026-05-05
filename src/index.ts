@@ -10,6 +10,7 @@ import { vValidator } from "@hono/valibot-validator";
 import { URLScraperRequestSchema } from "./types";
 import Scraper from "./scraper";
 import { scraperRules } from "./scraper-rules";
+import { errorHandler, notFoundHandler } from "./middleware";
 
 const app = new Hono();
 app.use(csrf());
@@ -17,6 +18,9 @@ app.use(logger());
 app.use(requestId());
 app.use(secureHeaders());
 app.use(uaBlocker({ blocklist: aiBots }));
+
+app.onError(errorHandler);
+app.notFound(notFoundHandler);
 
 app.basePath("/api").post("/extract", vValidator("json", URLScraperRequestSchema), async (c) => {
   let { url } = c.req.valid("json");
